@@ -7,7 +7,7 @@ This manuscript is currently in preparation. In the meantime, you may cite the s
 ```bibtex
 @unpublished{Li2026_DORM,
   author = {Li, Don},
-  title  = {Dynamically-Scaled Optimal Recursive Momentum (DORM) Limited-Memory (L-)BFGS},
+  title  = {DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Multi-Batch Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap},
   note   = {Manuscript in preparation. Code available at \url{[https://github.com/donlipdx-engr/DORM-L-BFGS](https://github.com/donlipdx-engr/DORM-L-BFGS)}},
   year   = {2026}
 }
