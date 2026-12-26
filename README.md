@@ -1,4 +1,4 @@
-# DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Multi-Batch Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap (In Preparation)
+# DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Stochastic Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap (In Preparation)
 
 <img width="1000" height="1000" alt="dorm_algpseudocode" src="https://github.com/user-attachments/assets/a95fab4c-f4e1-4a55-9b0d-f765d6c73808" />
 
